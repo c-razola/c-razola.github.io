@@ -1,7 +1,8 @@
-# Agent Guidelines for Academic Pages (academicpages.github.io, v.0.9.x)
+# Agent guidelines for this repository
 
-**This file contains important information for coding agents working in this repo.**
+This repository is the personal academic website of María del Carmen Razola Díaz (https://c-razola.github.io). It is not the AcademicPages template, so do not open upstream pull requests.
 
-`academicpages.github.io` is a Jekyll theme for academic, professional, and personal portfolio-oriented websites. The the typical use pattern is to "Use this template" to "Create a new repository" (see [Creating a repository from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)) where the user will then make their own edits to customize the template to create their own personal GitHub pages website. 
-
-If a user has created a personal website, there is **no need** to create a pull request back to the `academicpages.github.io` repository on an issue with instructions on updating the site.
+* All site text is in English. Keep content factual and consistent with the author's CV.
+* Do not publish national ID numbers or phone numbers. Contact details are limited to the email and ORCID shown on the site.
+* Publication and talk pages are generated from `markdown_generator/publications.tsv` and `talks.tsv`; edit the TSV and regenerate instead of hand-editing generated files where possible.
+* The talk map reads `talkmap/org-locations.js`.
