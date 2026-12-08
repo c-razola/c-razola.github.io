@@ -11,11 +11,50 @@ I am a postdoctoral researcher in **Food Science and Technology** at the **Unive
 
 My work combines **pulsed electric fields (PEF)**, **sonotrode ultrasound-assisted extraction**, **supercritical fluid extraction (SFE)** and **lactic acid fermentation** to recover bioactive compounds (polyphenols, procyanidins and natural antioxidants) from agricultural and food-processing residues for use in functional foods and nutraceuticals.
 
-### Career highlights and research metrics
-* **Scientific output:** 37 articles in JCR journals (31 in Q1, 7 of them in the first decile), 3 book chapters (Elsevier, Springer Nature and Nova Science Publishers), an h-index of 19 and 1,025 citations.
-* **Research leadership:** first author of 54% of my articles, with 13 international and 3 national collaborations. I have taken part in European projects (SHEALTHY under Horizon 2020 and MARMADE under Horizon Europe), national and regional R&D projects, and university–company chairs and contracts.
-* **Training and mobility:** PhD in Nutrition and Food Science from the University of Granada (2024, *summa cum laude* with international mention), funded by a predoctoral FPU fellowship. Research stay at the University of Bologna (2022), which earned me the University of Granada's award for excellence in international doctoral mobility (2023). Awarded a José Castillejo Junior fellowship for a stay at the University of Copenhagen (May to July 2027).
-* **Accreditation and service:** accredited by ANECA as *Profesora Contratada Doctora* and as *Profesora de Universidad Privada*. 66 peer reviews for 21 international journals and member of five scientific organising committees.
+### Research at a glance
+
+| 37 | 31 | 54% | 19 | 1,025 | 2 |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| JCR articles | Q1 articles (7 D1) | as first author | h-index | citations | PhD students co-supervised |
+
+*Scopus ID 57216201706. Figures as of November 2026. See also my [research vision](/research-vision/).*
+
+### Selected contributions
+
+**1. Pulsed electric fields to unlock citrus by-products** ([LWT, 2024](https://doi.org/10.1016/j.lwt.2024.115950))
+* *Challenge:* conventional extraction leaves much of the phenolic fraction in orange by-products.
+* *My role:* first author; PEF pre-treatment combined with probe ultrasound, with ATB Potsdam.
+* *Result:* +27.5% total phenolics, +29.4% hesperidin and +38.9% narirutin.
+
+**2. A transferable strategy: olive leaves** ([Foods, 2025](https://doi.org/10.3390/foods14030368))
+* *Challenge:* test whether PEF also works in a very different matrix.
+* *My role:* first author, with ATB Potsdam.
+* *Result:* +26.8% hydroxytyrosol, +21.7% oleuropein and +32.3% antioxidant activity (DPPH).
+
+**3. Fermentation combined with ultrasound** (Food Research International, [2025](https://doi.org/10.1016/j.foodres.2024.115602) and [2026](https://doi.org/10.1016/j.foodres.2026.120138))
+* *Challenge:* many phenolics remain bound in plant tissue.
+* *My role:* first author; integration of lactic acid fermentation and sonotrode extraction.
+* *Result:* phenolic-enriched extracts from moringa and olive leaves.
+
+**4. From the laboratory to pilot scale** ([LWT, 2024](https://doi.org/10.1016/j.lwt.2024.116538))
+* *Challenge:* make phenolic recovery food-grade and scalable.
+* *My role:* co-author, in a university-industry collaboration with Bio Base Europe Pilot Plant (Ghent).
+* *Result:* solvent-free, non-thermal pilot process for orange peels with membrane concentration.
+
+**5. Safety of processed foods** ([Food Chemistry, 2026](https://doi.org/10.1016/j.foodchem.2026.148866))
+* *Challenge:* thermal processing can form furans.
+* *My role:* corresponding author.
+* *Result:* determination of furan and methylfurans in manufactured and commercial ratatouille.
+
+### Leadership and independence
+
+* **Competitive funding as an individual researcher:** FPU predoctoral and Juan de la Cierva postdoctoral contracts, José Castillejo Junior fellowship and Santander Postdoctoral Research grant.
+* **Training researchers:** co-supervision of 2 PhD students and supervision of BSc and MSc theses.
+* **International network:** 13 international collaborations; stays in Bologna and Lisbon, and at the University of Copenhagen in 2027.
+* **European projects:** SHEALTHY (Horizon 2020) and MARMADE (Circular Bio-based Europe).
+* **Teaching innovation:** co-principal investigator of a project at the Universitat de València.
+* **Service:** 66 peer reviews for 21 international journals and member of five scientific organising committees.
+* **Training and accreditation:** PhD in Nutrition and Food Science, University of Granada (2024, *summa cum laude* with international mention); accredited by ANECA as *Profesora Contratada Doctora* and *Profesora de Universidad Privada*.
 
 ### Core research lines
 1. **Non-thermal and green extraction technologies:** optimisation of pulsed electric fields, high-intensity sonotrode ultrasound and supercritical fluid extraction at laboratory and pilot scale.

@@ -1,5 +1,8 @@
 # Header links, in display order.
 main:
+  - title: "Research vision"
+    url: /research-vision/
+
   - title: "Publications"
     url: /publications/
 
