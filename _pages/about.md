@@ -24,4 +24,6 @@ My work directly supports the **circular bioeconomy** and the **green transition
 ---
 
 ### Interactive Career Timeline & Global Collaboration Network
-*(Pendiente aqui los códigos `<iframe>` de **TimelineJS** y **Datawrapper** una vez los genere, tengo que preguntar aun)*
+<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vTvHLcjwGJaIjjjvUSllUwNCj9l50mwTMwHbAoua4F8V9sINOn8EP5KCBCemG_-ZLLLFJqzHuL7HW30&font=Default&lang=en&initial_zoom=2&width=100%25&height=650' width='100%' height='650' webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder='0'></iframe>
+
+<iframe title="International Footprint &amp;amp; Academic Network" aria-label="Symbol map" id="datawrapper-chart-qGgG1" src="https://datawrapper.dwcdn.net/qGgG1/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="380" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
